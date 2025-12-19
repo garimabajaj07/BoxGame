@@ -1,0 +1,118 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* BACKGROUND */
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* START BUTTON */
+button {
+  padding: 18px 40px;
+  font-size: 1.3rem;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  background: linear-gradient(135deg, #ff512f, #dd2476);
+  color: white;
+  font-weight: 600;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.4);
+}
+
+/* GAME SCREEN */
+.wrapper {
+  width: 100vw;
+  height: 100vh;
+  padding-top: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* TIMER & SCORE */
+.wrapper span {
+  color: white;
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin: 5px 0;
+}
+
+.wrapper span:first-of-type {
+  margin-bottom: 10px;
+}
+
+/* GAME AREA */
+.mainBox {
+  width: 90%;
+  max-width: 500px;
+  height: 420px;
+  background: white;
+  border-radius: 20px;
+  margin-top: 20px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+}
+
+/* MOVING BOX */
+.box {
+  width: 60px;
+  height: 60px;
+  position: absolute;
+  border-radius: 14px;
+  cursor: pointer;
+  background: linear-gradient(135deg, #36d1dc, #5b86e5);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+  transition: top 0.3s ease, left 0.3s ease, transform 0.1s ease;
+}
+
+.box:hover {
+  transform: scale(1.15) rotate(6deg);
+}
+
+/* GAME OVER */
+p {
+  font-size: 2rem;
+  font-weight: 700;
+  color: white;
+  background: rgba(0, 0, 0, 0.35);
+  padding: 25px 45px;
+  border-radius: 16px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .mainBox {
+    height: 330px;
+  }
+
+  .box {
+    width: 45px;
+    height: 45px;
+  }
+
+  button {
+    font-size: 1.1rem;
+    padding: 14px 30px;
+  }
+
+  p {
+    font-size: 1.6rem;
+  }
+}
